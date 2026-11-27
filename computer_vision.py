@@ -7,7 +7,8 @@
 #
 # ENVIRONMENT:
 # Select Interpreter -> CTRL + SHIFT + P
-# Choosepath of the folder GITHUB COMPUTER VISION\.venv\Scripts\python.exe
+# Choose:
+# GITHUB COMPUTER VISION\.venv\Scripts\python.exe
 #
 # INSTALLATION (execute in VS Code terminal, not in this Python file):
 #
@@ -54,7 +55,7 @@ print("Python interpreter:", sys.executable)
 BASE_DIR = Path(__file__).resolve().parent
 
 # INPUT IMAGES
-input_path = BASE_DIR / "PHOTO_CV.png"
+input_path = BASE_DIR / "PHOTO_1.png"
 background_path = BASE_DIR / "BACKGROUND.jpeg"
 
 # OUTPUT IMAGES
@@ -76,6 +77,8 @@ print("Portrait found:", input_path)
 print("Background found:", background_path)
 
 
+
+print("Image saved without original metadata.")
 # =================================================================================================
 # STEP 1 - IMAGE LOADING & ANALYSIS
 # =================================================================================================
@@ -333,7 +336,7 @@ output = remove(
 )
 
 
-# Save transparent PNG
+# Save transparent jpeg
 
 output.save(output_path)
 
